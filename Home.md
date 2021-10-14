@@ -1,4 +1,4 @@
-# Student Name: Home Page 
+# Student Name: Nicoara Danci
 ## Student ID: {21900000}
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
