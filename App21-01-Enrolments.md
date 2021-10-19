@@ -56,15 +56,13 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 5. Add this module as part of the course
 6. Print out the details of the course's module
 
-### Student Testing
-https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app211-enrollments/tests/test2.PNG   
+### Student Testing 
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app211-enrollments/tests/test2.PNG)    
+      
 
-*To be replaced by links to the students own text files*        
-
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app211-enrollments/tests/test01.txt)
+[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app211-enrollments/tests/test02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
