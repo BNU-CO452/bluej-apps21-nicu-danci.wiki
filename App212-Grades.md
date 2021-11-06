@@ -117,8 +117,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Only one assignment per module (usually modules mark is composed of more than one assignment)
+2. No permanent store of the data. 
+3. Option to change the number of credits for every module.
+4. Usefull if it was per semester/year.
+5. No user interface.
