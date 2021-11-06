@@ -60,6 +60,7 @@ The following tests should be carried out first without any coding:-
 7. Set a value for the ModuleMark
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
+
 ![Grades Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/fc1d4fc9058cd070a0daafbe9efb7dad4e3432f2/app212-grades/tests/test1.PNG)
 
 [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app212-grades/tests/test1.txt)
@@ -81,7 +82,9 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
+![Grades Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app212-grades/tests/test2.PNG)
+
+[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app212-grades/tests/test2.txt)
 
 [Link to the Terminal Window Tests Stage 1]()     
 [Link to the Terminal Window Tests Stage 2]()
