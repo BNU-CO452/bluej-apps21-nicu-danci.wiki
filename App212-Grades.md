@@ -115,8 +115,6 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
 1. Only one assignment per module (usually modules mark is composed of more than one assignment)
 2. No permanent store of the data. 
 3. Option to change the number of credits for every module.
