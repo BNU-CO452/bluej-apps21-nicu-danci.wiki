@@ -80,5 +80,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. Improvement: Listing the price for each product in stock.
 2. Improvement: After buying a product, the user can put a review about that product. 
 3. Improvement: A description of the product 
-4. Improvement: List the products based on popularity (more sold = increased popularity)
+4. Improvement: List the products based on popularity based on how many were sold
 5. Limitation: No user interface (UI)
