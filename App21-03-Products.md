@@ -76,10 +76,9 @@ https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app213-products
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. Improvement: Listing the price for each product in stock.
 2. Improvement: After buying a product, the user can put a review about that product. 
 3. Improvement: A description of the product 
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+4. Improvement: List the products based on popularity (more sold = increased popularity)
+5. Limitation: No user interface (UI)
