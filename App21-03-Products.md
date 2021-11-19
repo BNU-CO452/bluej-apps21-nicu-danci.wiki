@@ -78,8 +78,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Improvement: listing of price/details/descriptions of products in stock.
-2. user review 
-3. Feature/Improvement/Limitation
+1. Improvement: Listing the price for each product in stock.
+2. Improvement: After buying a product, the user can put a review about that product. 
+3. Improvement: A description of the product 
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
