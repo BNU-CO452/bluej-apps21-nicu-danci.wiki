@@ -67,18 +67,19 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+![Product Tests](
+https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app213-products/tests/test02.PNG)
 
-[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/9d4bbff766c4d5f89633e66ac6798962b1a2391d/app213-products/tests/test01.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-nicu-danci/blob/master/app213-products/tests/test02.txt)
+      
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
+1. Improvement: listing of price/details/descriptions of products in stock.
+2. user review 
 3. Feature/Improvement/Limitation
 4. Feature/Improvement/Limitation
 5. Feature/Improvement/Limitation
